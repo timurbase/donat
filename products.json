@@ -1,0 +1,68 @@
+{
+  "uz": {
+    "double_bonus": [
+      {"diamonds": 50, "bonus": 50, "price": 15000, "label": "50+50"},
+      {"diamonds": 150, "bonus": 150, "price": 36000, "label": "150+150"},
+      {"diamonds": 250, "bonus": 250, "price": 56000, "label": "250+250"},
+      {"diamonds": 500, "bonus": 500, "price": 115000, "label": "500+500"}
+    ],
+    "packages": [
+      {"diamonds": 11, "price": 3000},
+      {"diamonds": 22, "price": 5000},
+      {"diamonds": 56, "price": 11000},
+      {"diamonds": 86, "price": 16000},
+      {"diamonds": 112, "price": 22000},
+      {"diamonds": 172, "price": 30000},
+      {"diamonds": 223, "price": 40000},
+      {"diamonds": 257, "price": 45000},
+      {"diamonds": 275, "price": 50000},
+      {"diamonds": 336, "price": 60000},
+      {"diamonds": 570, "price": 100000},
+      {"diamonds": 706, "price": 116000},
+      {"diamonds": 1163, "price": 195000},
+      {"diamonds": 2195, "price": 358000},
+      {"diamonds": 2398, "price": 388000},
+      {"diamonds": 3688, "price": 570000},
+      {"diamonds": 5532, "price": 853000},
+      {"diamonds": 6042, "price": 968000},
+      {"diamonds": 9288, "price": 1420000}
+    ],
+    "passes": [
+      {"name": "🌟 Skini (Сумеречный пропуск)", "price": 110000},
+      {"name": "📅 Haftalik propusk", "price": 20000}
+    ]
+  },
+  "ru": {
+    "double_bonus": [
+      {"diamonds": 50, "bonus": 50, "price": 15000, "label": "50+50"},
+      {"diamonds": 150, "bonus": 150, "price": 36000, "label": "150+150"},
+      {"diamonds": 250, "bonus": 250, "price": 56000, "label": "250+250"},
+      {"diamonds": 500, "bonus": 500, "price": 115000, "label": "500+500"}
+    ],
+    "packages": [
+      {"diamonds": 11, "price": 3000},
+      {"diamonds": 22, "price": 5000},
+      {"diamonds": 56, "price": 11000},
+      {"diamonds": 86, "price": 16000},
+      {"diamonds": 112, "price": 22000},
+      {"diamonds": 172, "price": 30000},
+      {"diamonds": 223, "price": 40000},
+      {"diamonds": 257, "price": 45000},
+      {"diamonds": 275, "price": 50000},
+      {"diamonds": 336, "price": 60000},
+      {"diamonds": 570, "price": 100000},
+      {"diamonds": 706, "price": 116000},
+      {"diamonds": 1163, "price": 195000},
+      {"diamonds": 2195, "price": 358000},
+      {"diamonds": 2398, "price": 388000},
+      {"diamonds": 3688, "price": 570000},
+      {"diamonds": 5532, "price": 853000},
+      {"diamonds": 6042, "price": 968000},
+      {"diamonds": 9288, "price": 1420000}
+    ],
+    "passes": [
+      {"name": "🌟 Skini (Сумеречный пропуск)", "price": 110000},
+      {"name": "📅 Haftalik propusk", "price": 20000}
+    ]
+  }
+}
